@@ -1,4 +1,4 @@
-Summary of page, overview, system discussion.
+Summary of page, overview, system discussion. (Please copy/paste the contents of this page for use in additional pages - it helps to keep the wiki easy to navigate as it gets bigger, thank you!)
 
 # Contents
 ## Rework proposal
