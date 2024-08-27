@@ -1,4 +1,2 @@
 **Related systems**
-
-<p style="text-align: center;">Gameplay Systems</p>
-| Example A | Example B | Example C |
+<p style="text-align: center;">| Example A | Example B | Example C |</p>
