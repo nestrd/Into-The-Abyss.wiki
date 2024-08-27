@@ -14,6 +14,8 @@ About feature B.
 ### Mechanic/feature C
 About feature C.
 
+## UI design
+
 ## Asset list
 | Asset Name | Asset Type | Asset Location |
 | ---------- | ---------- | -------------- |
