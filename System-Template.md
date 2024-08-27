@@ -17,7 +17,6 @@ About feature C.
 | Asset Name | Asset Type | Asset Location |
 | ---------- | ---------- | -------------- |
 |            |            |                |
-| ---------- | ---------- | -------------- |
 
 # Related Systems
 * Example A
