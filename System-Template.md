@@ -5,12 +5,22 @@ Summary of page, overview, system discussion.
 
 ## Mechanics/features
 ### Mechanic/feature A
+About feature A.
+
 ### Mechanic/feature B
+About feature B.
+
 ### Mechanic/feature C
-### Mechanic/feature D
+About feature C.
 
 ## Asset list
+| Asset Name | Asset Type | Asset Location |
+| ---------- | ---------- | -------------- |
+|            |            |                |
+| ---------- | ---------- | -------------- |
 
 # Related Systems
-| Example A | Example B | Example C |
-| --------- | --------- | --------- |
+* Example A
+* Example B
+* Example C
+
