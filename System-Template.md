@@ -10,3 +10,7 @@ Summary of page, overview, system discussion.
 ### Mechanic/feature D
 
 ## Asset list
+
+# Related Systems
+| Example A | Example B | Example C |
+| --------- | --------- | --------- |
