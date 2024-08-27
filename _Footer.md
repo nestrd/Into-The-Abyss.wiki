@@ -1,4 +1,4 @@
-| **Related systems** |
+**Related systems**
 | --------- | --------- | --------- |
 | Example A | Example B | Example C |
 | --------- | --------- | --------- |
