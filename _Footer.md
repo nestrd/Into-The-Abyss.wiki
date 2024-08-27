@@ -1,5 +1,4 @@
 **Related systems**
 
-| Gameplay Systems |
-| ---------------- |
+<p style="text-align: center;">Gameplay Systems<\p>
 | Example A | Example B | Example C |
