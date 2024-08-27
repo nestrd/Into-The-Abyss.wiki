@@ -1,3 +1,5 @@
+This page hopefully contains everything you need to get started with the project. If it doesn't, please direct message Tori on Discord (@liswifi).
+
 # Contents
 ## Original itch.io demo
 The original prototype demo created during a 9 week development window by Tori Miller, Frazer Beckett, Amy Wozny, Shannon Brebbin, Ethan Williams, and Freyja Weller. The aim of the demo was to demonstrate the overall flow of gameplay, card mechanics, how the hub area and dungeons would physically connect, and experimenting with art direction and storytelling.
