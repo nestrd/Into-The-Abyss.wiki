@@ -21,7 +21,7 @@ About feature C.
 | ---------- | ---------- | -------------- |
 |            |            |                |
 
-# Related Systems
+# Related Pages
 * Example A
 * Example B
 * Example C
