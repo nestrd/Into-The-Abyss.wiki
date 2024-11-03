@@ -25,10 +25,10 @@ Relationships: Cinna (parent), Farin (parent), Muna (sibling).
 ### Gardene - Innkeeper, middle-aged
 Relationships: None.
 
-### Gata - Retired Researcher, elderly
+### Gata - Researcher, elderly
 Relationships: 
 
-### Retired Inventor, elderly
+### Luoda - Inventor, elderly
 Relationships: 
 
 ## Asset list
