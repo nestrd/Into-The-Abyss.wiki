@@ -28,6 +28,9 @@ Relationships: None.
 ### Gata - Retired Researcher, elderly
 Relationships: 
 
+### Retired Inventor, elderly
+Relationships: 
+
 ## Asset list
 | Asset Name | Asset Type | Asset Location |
 | ---------- | ---------- | -------------- |
