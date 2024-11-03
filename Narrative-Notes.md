@@ -26,10 +26,10 @@ Relationships: Cinna (parent), Farin (parent), Muna (sibling).
 Relationships: None.
 
 ### Gata - Researcher, elderly
-Relationships: 
+Relationships: Luoda (sibling).
 
 ### Luoda - Inventor, elderly
-Relationships: 
+Relationships: Gata (sibling).
 
 ## Asset list
 | Asset Name | Asset Type | Asset Location |
